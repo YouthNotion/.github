@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Youth Notion — Empowering Youth, Building Civic Tech">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06141B" />
+      <stop offset="50%" stop-color="#0B252C" />
+      <stop offset="100%" stop-color="#0D1B2A" />
+    </linearGradient>
+
+    <radialGradient id="glow-emerald" cx="82%" cy="28%" r="45%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.28" />
+      <stop offset="55%" stop-color="#0D9488" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#06141B" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glow-cyan" cx="15%" cy="85%" r="40%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#06141B" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34D399" />
+      <stop offset="50%" stop-color="#2DD4BF" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+
+    <pattern id="dot-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94A3B8" fill-opacity="0.14" />
+    </pattern>
+
+    <clipPath id="card-clip">
+      <rect x="0" y="0" width="1200" height="320" rx="18" ry="18" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card-clip)">
+    <!-- Base Background -->
+    <rect width="1200" height="320" fill="url(#bg-grad)" />
+    <rect width="1200" height="320" fill="url(#dot-grid)" />
+    <rect width="1200" height="320" fill="url(#glow-emerald)" />
+    <rect width="1200" height="320" fill="url(#glow-cyan)" />
+
+    <!-- Subtle Geometric Network Art (Right Side) -->
+    <g opacity="0.55" stroke="#2DD4BF" stroke-width="1.2" fill="none">
+      <path d="M 860 55 L 965 110 L 1085 70 L 1140 165 L 1030 235 L 915 190 Z" stroke-opacity="0.28" />
+      <path d="M 965 110 L 915 190 M 965 110 L 1030 235 M 1085 70 L 1030 235" stroke-opacity="0.2" />
+      <path d="M 815 155 Q 920 120 1010 175 T 1175 130" stroke="url(#accent-line)" stroke-width="1.6" stroke-opacity="0.45" />
+      <path d="M 830 235 Q 935 195 1045 245 T 1185 215" stroke="#38BDF8" stroke-width="1" stroke-opacity="0.25" />
+    </g>
+
+    <!-- Network Nodes -->
+    <g>
+      <circle cx="860" cy="55" r="4" fill="#34D399" opacity="0.7" />
+      <circle cx="965" cy="110" r="5.5" fill="#2DD4BF" opacity="0.85" />
+      <circle cx="1085" cy="70" r="4" fill="#38BDF8" opacity="0.75" />
+      <circle cx="1140" cy="165" r="5" fill="#34D399" opacity="0.8" />
+      <circle cx="1030" cy="235" r="4.5" fill="#2DD4BF" opacity="0.75" />
+      <circle cx="915" cy="190" r="4" fill="#38BDF8" opacity="0.65" />
+      <circle cx="965" cy="110" r="12" fill="none" stroke="#34D399" stroke-opacity="0.28" stroke-width="1.2" />
+      <circle cx="1140" cy="165" r="11" fill="none" stroke="#34D399" stroke-opacity="0.25" stroke-width="1.2" />
+    </g>
+
+    <!-- Left Accent Bar -->
+    <rect x="64" y="54" width="4" height="212" rx="2" fill="url(#accent-line)" />
+
+    <!-- Eyebrow Pill -->
+    <rect x="90" y="56" width="332" height="28" rx="14" fill="#10B981" fill-opacity="0.14" stroke="#34D399" stroke-opacity="0.4" stroke-width="1" />
+    <circle cx="108" cy="70" r="4" fill="#34D399" />
+    <text x="122" y="74.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.4" fill="#6EE7B7">
+      YOUTH-LED CIVIC TECH • BANGLADESH
+    </text>
+
+    <!-- Main Organization Title -->
+    <text x="88" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="-1.2" fill="#F8FAFC">
+      Youth Notion
+    </text>
+
+    <!-- Tagline -->
+    <text x="90" y="188" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="400" fill="#CBD5E1">
+      Equipping young people with civic knowledge, digital tools, and community action.
+    </text>
+
+    <!-- Bottom Metadata Pills -->
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="500">
+      <rect x="90" y="226" width="176" height="32" rx="8" fill="#0F172A" fill-opacity="0.65" stroke="#334155" stroke-width="1" />
+      <text x="108" y="246.5" fill="#E2E8F0">Noakhali, Bangladesh</text>
+
+      <rect x="278" y="226" width="212" height="32" rx="8" fill="#0F172A" fill-opacity="0.65" stroke="#334155" stroke-width="1" />
+      <text x="296" y="246.5" fill="#E2E8F0">Open Source Social Impact</text>
+
+      <rect x="502" y="226" width="194" height="32" rx="8" fill="#0F172A" fill-opacity="0.65" stroke="#334155" stroke-width="1" />
+      <text x="520" y="246.5" fill="#5EEAD4">youthnotion.orgs.bd</text>
+    </g>
+
+    <!-- Outer Subtle Border -->
+    <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="18" ry="18" fill="none" stroke="#1E293B" stroke-width="1.5" />
+  </g>
+</svg>
