@@ -1,97 +1,63 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Youth Notion — Empowering Youth, Building Civic Tech">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Youth Notion — Civic technology in motion</title>
+  <desc id="desc">The Youth Notion logo framed by animated futuristic interface rings and a scanning light.</desc>
   <defs>
-    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#06141B" />
-      <stop offset="50%" stop-color="#0B252C" />
-      <stop offset="100%" stop-color="#0D1B2A" />
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#071722"/>
+      <stop offset=".55" stop-color="#0b2730"/>
+      <stop offset="1" stop-color="#10213a"/>
     </linearGradient>
-
-    <radialGradient id="glow-emerald" cx="82%" cy="28%" r="45%">
-      <stop offset="0%" stop-color="#10B981" stop-opacity="0.28" />
-      <stop offset="55%" stop-color="#0D9488" stop-opacity="0.09" />
-      <stop offset="100%" stop-color="#06141B" stop-opacity="0" />
-    </radialGradient>
-
-    <radialGradient id="glow-cyan" cx="15%" cy="85%" r="40%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.18" />
-      <stop offset="100%" stop-color="#06141B" stop-opacity="0" />
-    </radialGradient>
-
-    <linearGradient id="accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#34D399" />
-      <stop offset="50%" stop-color="#2DD4BF" />
-      <stop offset="100%" stop-color="#38BDF8" />
+    <linearGradient id="wire" x2="1">
+      <stop stop-color="#34d399"/>
+      <stop offset=".55" stop-color="#2dd4bf"/>
+      <stop offset="1" stop-color="#60a5fa"/>
     </linearGradient>
-
-    <pattern id="dot-grid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#94A3B8" fill-opacity="0.14" />
-    </pattern>
-
-    <clipPath id="card-clip">
-      <rect x="0" y="0" width="1200" height="320" rx="18" ry="18" />
-    </clipPath>
+    <radialGradient id="halo">
+      <stop stop-color="#14b8a6" stop-opacity=".23"/>
+      <stop offset="1" stop-color="#14b8a6" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="round"><rect width="1200" height="360" rx="20"/></clipPath>
   </defs>
+  <g clip-path="url(#round)">
+    <rect width="1200" height="360" fill="url(#bg)"/>
+    <!-- Youth Notion mark in a pulsing sci-fi interface. -->
+    <circle cx="955" cy="180" r="170" fill="url(#halo)"/>
+    <circle cx="955" cy="180" r="119" fill="#071722" fill-opacity=".72" stroke="#315361" stroke-width="1.5"/>
+    <circle cx="955" cy="180" r="132" fill="none" stroke="#34d399" stroke-width="1.5" stroke-dasharray="2 11" opacity=".75">
+      <animateTransform attributeName="transform" type="rotate" from="0 955 180" to="360 955 180" dur="32s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="955" cy="180" r="145" fill="none" stroke="#60a5fa" stroke-width="1.5" stroke-dasharray="48 18 4 18" opacity=".62">
+      <animateTransform attributeName="transform" type="rotate" from="360 955 180" to="0 955 180" dur="24s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="955" cy="180" r="111" fill="none" stroke="#5eead4" stroke-width="2" opacity=".65">
+      <animate attributeName="r" values="108;116;108" dur="3.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values=".38;.9;.38" dur="3.8s" repeatCount="indefinite"/>
+    </circle>
+    <path d="M955 34v18m0 256v18M809 180h18m256 0h18" stroke="#6ee7b7" stroke-width="2" stroke-linecap="round" opacity=".8"/>
+    <path d="M857 82l13 13m170 170 13 13m0-196-13 13M870 265l-13 13" stroke="#60a5fa" stroke-width="2" stroke-linecap="round" opacity=".62"/>
+    <circle r="4" fill="#d1fae5">
+      <animateMotion dur="8s" repeatCount="indefinite" path="M955 35 A145 145 0 1 1 954.9 35"/>
+    </circle>
+    <!-- Original Youth Notion mark inside the animated HUD. -->
+    <image x="865" y="90" width="180" height="180" preserveAspectRatio="xMidYMid meet" href="data:image/png;base64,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"/>
 
-  <g clip-path="url(#card-clip)">
-    <!-- Base Background -->
-    <rect width="1200" height="320" fill="url(#bg-grad)" />
-    <rect width="1200" height="320" fill="url(#dot-grid)" />
-    <rect width="1200" height="320" fill="url(#glow-emerald)" />
-    <rect width="1200" height="320" fill="url(#glow-cyan)" />
+    <rect x="66" y="54" width="4" height="252" rx="2" fill="url(#wire)"/>
+    <rect x="92" y="57" width="327" height="30" rx="15" fill="#10b981" opacity=".14" stroke="#34d399" stroke-opacity=".5"/>
+    <circle cx="111" cy="72" r="4" fill="#34d399">
+      <animate attributeName="opacity" values="1;.32;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="126" y="76" fill="#a7f3d0" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.5">YOUTH-LED CIVIC TECHNOLOGY</text>
+    <text x="91" y="165" fill="#f8fafc" font-family="Arial, sans-serif" font-size="66" font-weight="800" letter-spacing="-2">Youth Notion</text>
+    <text x="94" y="207" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="19">Building digital tools for stronger, more connected communities.</text>
 
-    <!-- Subtle Geometric Network Art (Right Side) -->
-    <g opacity="0.55" stroke="#2DD4BF" stroke-width="1.2" fill="none">
-      <path d="M 860 55 L 965 110 L 1085 70 L 1140 165 L 1030 235 L 915 190 Z" stroke-opacity="0.28" />
-      <path d="M 965 110 L 915 190 M 965 110 L 1030 235 M 1085 70 L 1030 235" stroke-opacity="0.2" />
-      <path d="M 815 155 Q 920 120 1010 175 T 1175 130" stroke="url(#accent-line)" stroke-width="1.6" stroke-opacity="0.45" />
-      <path d="M 830 235 Q 935 195 1045 245 T 1185 215" stroke="#38BDF8" stroke-width="1" stroke-opacity="0.25" />
+    <g font-family="Arial, sans-serif" font-size="13" font-weight="600">
+      <rect x="94" y="247" width="174" height="36" rx="10" fill="#0d1c2c" stroke="#335164"/>
+      <text x="112" y="270" fill="#e2e8f0">Open-source projects</text>
+      <rect x="280" y="247" width="174" height="36" rx="10" fill="#0d1c2c" stroke="#335164"/>
+      <text x="298" y="270" fill="#e2e8f0">Civic technology</text>
+      <rect x="466" y="247" width="190" height="36" rx="10" fill="#0d1c2c" stroke="#335164"/>
+      <text x="484" y="270" fill="#a7f3d0">Noakhali, Bangladesh</text>
     </g>
-
-    <!-- Network Nodes -->
-    <g>
-      <circle cx="860" cy="55" r="4" fill="#34D399" opacity="0.7" />
-      <circle cx="965" cy="110" r="5.5" fill="#2DD4BF" opacity="0.85" />
-      <circle cx="1085" cy="70" r="4" fill="#38BDF8" opacity="0.75" />
-      <circle cx="1140" cy="165" r="5" fill="#34D399" opacity="0.8" />
-      <circle cx="1030" cy="235" r="4.5" fill="#2DD4BF" opacity="0.75" />
-      <circle cx="915" cy="190" r="4" fill="#38BDF8" opacity="0.65" />
-      <circle cx="965" cy="110" r="12" fill="none" stroke="#34D399" stroke-opacity="0.28" stroke-width="1.2" />
-      <circle cx="1140" cy="165" r="11" fill="none" stroke="#34D399" stroke-opacity="0.25" stroke-width="1.2" />
-    </g>
-
-    <!-- Left Accent Bar -->
-    <rect x="64" y="54" width="4" height="212" rx="2" fill="url(#accent-line)" />
-
-    <!-- Eyebrow Pill -->
-    <rect x="90" y="56" width="332" height="28" rx="14" fill="#10B981" fill-opacity="0.14" stroke="#34D399" stroke-opacity="0.4" stroke-width="1" />
-    <circle cx="108" cy="70" r="4" fill="#34D399" />
-    <text x="122" y="74.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.4" fill="#6EE7B7">
-      YOUTH-LED CIVIC TECH • BANGLADESH
-    </text>
-
-    <!-- Main Organization Title -->
-    <text x="88" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="-1.2" fill="#F8FAFC">
-      Youth Notion
-    </text>
-
-    <!-- Tagline -->
-    <text x="90" y="188" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="400" fill="#CBD5E1">
-      Equipping young people with civic knowledge, digital tools, and community action.
-    </text>
-
-    <!-- Bottom Metadata Pills -->
-    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="500">
-      <rect x="90" y="226" width="176" height="32" rx="8" fill="#0F172A" fill-opacity="0.65" stroke="#334155" stroke-width="1" />
-      <text x="108" y="246.5" fill="#E2E8F0">Noakhali, Bangladesh</text>
-
-      <rect x="278" y="226" width="212" height="32" rx="8" fill="#0F172A" fill-opacity="0.65" stroke="#334155" stroke-width="1" />
-      <text x="296" y="246.5" fill="#E2E8F0">Open Source Social Impact</text>
-
-      <rect x="502" y="226" width="194" height="32" rx="8" fill="#0F172A" fill-opacity="0.65" stroke="#334155" stroke-width="1" />
-      <text x="520" y="246.5" fill="#5EEAD4">youthnotion.orgs.bd</text>
-    </g>
-
-    <!-- Outer Subtle Border -->
-    <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="18" ry="18" fill="none" stroke="#1E293B" stroke-width="1.5" />
+    <rect x="1" y="1" width="1198" height="358" rx="19" fill="none" stroke="#2a4657" stroke-width="2"/>
   </g>
 </svg>
