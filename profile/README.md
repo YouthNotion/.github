@@ -58,64 +58,96 @@ We bridge the gap between young people and meaningful civic impact by combining 
 
 ## 🧰 Tech Stack & Engineering
 
-We engineer fast, accessible, low-overhead web platforms designed to run reliably across communities—from edge-cached static sites to real-time civic apps.
+Our projects use different tools for community websites, mobile apps, data services, and connected devices. The animated panels show the stacks we have used across Youth Notion repositories.
 
 <table>
   <tr>
     <td width="33.3%" valign="top">
       <h4>⚡ Web &amp; Frontend</h4>
+      <p><img src="./assets/web-stack.svg" alt="Animated web interface with the frameworks used across our sites" width="100%" /></p>
+      <p>Astro, Marko Run, Next.js with React, Nuxt with Vue, and SvelteKit with Svelte.</p>
       <p>
-        Lean, responsive interfaces built with modern SSR and island architectures for speed on any connection.
-      </p>
-      <p>
-        <img src="https://img.shields.io/badge/SvelteKit-FF3E00?style=flat-square&logo=svelte&logoColor=white" alt="SvelteKit" />
         <img src="https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white" alt="Astro" />
+        <img src="https://img.shields.io/badge/Marko-10B981?style=flat-square" alt="Marko" />
+        <img src="https://img.shields.io/badge/Next.js-111827?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
         <img src="https://img.shields.io/badge/Nuxt-00DC82?style=flat-square&logo=nuxtdotjs&logoColor=white" alt="Nuxt" />
-        <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue.js" />
+        <img src="https://img.shields.io/badge/SvelteKit-FF3E00?style=flat-square&logo=svelte&logoColor=white" alt="SvelteKit" />
+      </p>
+    </td>
+    <td width="33.3%" valign="top">
+      <h4>📱 Mobile Apps</h4>
+      <p><img src="./assets/mobile-stack.svg" alt="Animated mobile civic app with a community map and connected services" width="100%" /></p>
+      <p>Sunagorik’s mobile app uses Expo, React Native, Expo Router, and TypeScript, with Supabase services. Android Studio supports Android builds and device testing; Java and Kotlin are part of our Android toolkit.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" alt="Expo" />
+        <img src="https://img.shields.io/badge/React%20Native-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React Native" />
+        <img src="https://img.shields.io/badge/Android%20Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white" alt="Android Studio" />
+        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+        <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
       </p>
     </td>
     <td width="33.3%" valign="top">
-      <h4>🗄️ Backend &amp; Data</h4>
+      <h4>🗄️ Data &amp; Telemetry</h4>
+      <p><img src="./assets/data-stack.svg" alt="Animated application data and time-series telemetry flowing between services" width="100%" /></p>
+      <p>Supabase and PostgreSQL support application data; Prisma is used in a Next.js application. InfluxDB stores sensor time series, with MQTT and Node-RED integrations and Grafana dashboards.</p>
       <p>
-        Strongly typed APIs, Postgres-backed real-time data, authentication, and structured civic workflows.
-      </p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django" />
         <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+        <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" />
+        <img src="https://img.shields.io/badge/InfluxDB-22ADF6?style=flat-square&logo=influxdb&logoColor=white" alt="InfluxDB" />
+        <img src="https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white" alt="MQTT" />
+        <img src="https://img.shields.io/badge/Node--RED-8F0000?style=flat-square&logo=nodered&logoColor=white" alt="Node-RED" />
+        <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" alt="Grafana" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="33.3%" valign="top">
+      <h4>📡 Embedded &amp; IoT</h4>
+      <p><img src="./assets/embedded-stack.svg" alt="Animated ESP8266 sensor board connected to environmental sensors" width="100%" /></p>
+      <p>ASTRA Unit 00 uses an ESP8266, Arduino C++, PlatformIO, Blynk, and environmental sensors. Other firmware work uses ESP-IDF with FreeRTOS; Arduino IDE is part of the development toolkit.</p>
+      <p>
+        <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
+        <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white" alt="Arduino" />
+        <img src="https://img.shields.io/badge/Arduino%20IDE-008184?style=flat-square&logo=arduino&logoColor=white" alt="Arduino IDE" />
+        <img src="https://img.shields.io/badge/PlatformIO-F5822A?style=flat-square&logo=platformio&logoColor=white" alt="PlatformIO" />
+        <img src="https://img.shields.io/badge/ESP--IDF-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP-IDF" />
+        <img src="https://img.shields.io/badge/FreeRTOS-179BD7?style=flat-square" alt="FreeRTOS" />
+        <img src="https://img.shields.io/badge/Blynk-24C48E?style=flat-square&logo=blynk&logoColor=white" alt="Blynk" />
       </p>
     </td>
     <td width="33.3%" valign="top">
-      <h4>☁️ Edge &amp; Infrastructure</h4>
+      <h4>☁️ Cloud &amp; Delivery</h4>
+      <p><img src="./assets/edge-stack.svg" alt="Animated edge network connecting cloud hosting to communities" width="100%" /></p>
+      <p>Projects deploy to Vercel, Cloudflare Workers, GitHub Pages, Render, and Netlify. Some services also run on Oracle Cloud Infrastructure (OCI) Free Tier compute.</p>
       <p>
-        Globally distributed edge routing, serverless execution, DNS security, and automated deployments.
-      </p>
-      <p>
-        <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare" />
         <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
+        <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare Workers" />
+        <img src="https://img.shields.io/badge/GitHub%20Pages-222222?style=flat-square&logo=githubpages&logoColor=white" alt="GitHub Pages" />
+        <img src="https://img.shields.io/badge/Render-111827?style=flat-square&logo=render&logoColor=white" alt="Render" />
+        <img src="https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white" alt="Netlify" />
+        <img src="https://img.shields.io/badge/Oracle%20Cloud-F80000?style=flat-square&logo=oracle&logoColor=white" alt="Oracle Cloud Infrastructure" />
+      </p>
+    </td>
+    <td width="33.3%" valign="top">
+      <h4>🖥️ Systems &amp; Quality</h4>
+      <p><img src="./assets/toolchain-stack.svg" alt="Animated code and automated build checks" width="100%" /></p>
+      <p>Our everyday environments include Linux and FreeBSD. TypeScript, JavaScript, and C++ span our applications and devices; automated checks include Playwright and Jest.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
+        <img src="https://img.shields.io/badge/FreeBSD-AB2B28?style=flat-square&logo=freebsd&logoColor=white" alt="FreeBSD" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright" />
+        <img src="https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white" alt="Jest" />
       </p>
     </td>
   </tr>
 </table>
 
 <div align="center">
-
-<p>
-  <img src="https://img.shields.io/badge/SvelteKit-FF3E00?style=for-the-badge&logo=svelte&logoColor=white" alt="SvelteKit" />
-  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white" alt="Astro" />
-  <img src="https://img.shields.io/badge/Nuxt-00DC82?style=for-the-badge&logo=nuxtdotjs&logoColor=white" alt="Nuxt" />
-  <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" alt="Vue.js" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
-</p>
-
-<sub>Edge-first delivery · Type-safe end-to-end · Accessible by default · Open source for social impact</sub>
-
+  <sub>Open source · Built for communities · Designed for real-world constraints</sub>
 </div>
 
 ---

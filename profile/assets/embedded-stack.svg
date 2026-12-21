@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 190" role="img" aria-labelledby="t d">
+  <title id="t">Embedded sensors and connected devices</title><desc id="d">An ESP8266 microcontroller connects environmental sensors to a live dashboard.</desc>
+  <defs><linearGradient id="panel" x2="1" y2="1"><stop stop-color="#102a36"/><stop offset="1" stop-color="#12233a"/></linearGradient><linearGradient id="signal" x2="1"><stop stop-color="#34d399"/><stop offset="1" stop-color="#60a5fa"/></linearGradient></defs>
+  <rect x="1" y="1" width="358" height="188" rx="16" fill="url(#panel)" stroke="#294655"/>
+  <rect x="123" y="47" width="114" height="87" rx="12" fill="#0a1c29" stroke="#5eead4" stroke-width="2"/>
+  <rect x="147" y="67" width="66" height="47" rx="5" fill="#123a45" stroke="#2dd4bf"/>
+  <text x="180" y="86" text-anchor="middle" fill="#f0fdfa" font-family="Arial,sans-serif" font-size="12" font-weight="700">ESP8266</text>
+  <circle cx="202" cy="104" r="3" fill="#34d399"><animate attributeName="opacity" values="1;.3;1" dur="2s" repeatCount="indefinite"/></circle>
+  <g stroke="#67e8f9" stroke-width="2"><path d="M139 40v7m14-7v7m14-7v7m14-7v7m14-7v7m14-7v7m14-7v7M139 134v7m14-7v7m14-7v7m14-7v7m14-7v7m14-7v7m14-7v7"/></g>
+  <g fill="#0b1c2a" stroke="#60a5fa" stroke-width="2"><rect x="30" y="57" width="55" height="40" rx="8"/><rect x="275" y="57" width="55" height="40" rx="8"/><rect x="30" y="108" width="55" height="30" rx="8"/><rect x="275" y="108" width="55" height="30" rx="8"/></g>
+  <g fill="#bfdbfe" font-family="Arial,sans-serif" font-size="8" font-weight="700" text-anchor="middle"><text x="57.5" y="80">TEMP</text><text x="302.5" y="80">HUMIDITY</text><text x="57.5" y="126">AIR</text><text x="302.5" y="126">RANGE</text></g>
+  <g fill="none" stroke="url(#signal)" stroke-width="2" stroke-dasharray="5 7"><path d="M85 76h38m114 0h38M85 122h38m114 0h38"/></g>
+  <circle cx="85" cy="76" r="3.5" fill="#d1fae5"><animateMotion dur="2.4s" repeatCount="indefinite" path="M0 0 38 0"/></circle>
+  <circle cx="237" cy="122" r="3.5" fill="#bfdbfe"><animateMotion dur="2.8s" repeatCount="indefinite" path="M0 0 38 0"/></circle>
+  <text x="180" y="174" text-anchor="middle" fill="#a7f3d0" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing=".7">C++ · ARDUINO · PLATFORMIO · BLYNK</text>
+</svg>
