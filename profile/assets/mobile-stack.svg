@@ -9,9 +9,9 @@
   <path d="M146 92c14-24 26 3 42-22s20-4 30-14" fill="none" stroke="url(#route)" stroke-width="3" stroke-linecap="round" stroke-dasharray="5 5"/>
   <circle cx="146" cy="92" r="5" fill="#34d399"/><circle cx="218" cy="56" r="5" fill="#60a5fa"/>
   <circle cx="146" cy="92" r="9" fill="none" stroke="#34d399"><animate attributeName="r" values="7;16;7" dur="2.6s" repeatCount="indefinite"/><animate attributeName="opacity" values=".7;0;.7" dur="2.6s" repeatCount="indefinite"/></circle>
-  <circle r="4" fill="#d1fae5"><animateMotion dur="2.8s" repeatCount="indefinite" path="M146 92 C160 68 172 95 188 70 S208 60 218 56"/></circle>
+  <circle cx="146" cy="92" r="4" fill="#d1fae5"><animateMotion dur="2.8s" repeatCount="indefinite" path="M0 0 C14 -24 26 3 42 -22 S62 -32 72 -36"/></circle>
   <g fill="#0b1d2b" stroke="#60a5fa" stroke-width="2"><circle cx="77" cy="72" r="19"/><circle cx="282" cy="72" r="19"/><circle cx="77" cy="128" r="19"/><circle cx="282" cy="128" r="19"/></g>
   <g fill="#93c5fd"><circle cx="77" cy="72" r="4"/><circle cx="282" cy="72" r="4"/><circle cx="77" cy="128" r="4"/><circle cx="282" cy="128" r="4"/></g>
-  <path d="M96 75 126 82m108 0 29-7M96 125l30-20m108 20-29-20" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="4 6" opacity=".65"/>
+  <path d="M96 75 126 82M234 82 263 75M96 125 126 105M234 105 263 125" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="4 6" opacity=".65"/>
   <text x="180" y="178" text-anchor="middle" fill="#bfdbfe" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1">EXPO · REACT NATIVE · TYPESCRIPT</text>
 </svg>
