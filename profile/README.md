@@ -128,7 +128,7 @@ Our projects use different tools for community websites, mobile apps, data servi
         <img src="https://img.shields.io/badge/Render-111827?style=flat-square&logo=render&logoColor=white" alt="Render" />
         <img src="https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white" alt="Netlify" />
         <img src="https://img.shields.io/badge/Oracle%20Cloud-F80000?style=flat-square&logo=oracle&logoColor=white" alt="Oracle Cloud Infrastructure" />
-        <img src="./assets/terraform-badge.svg" alt="Terraform animated badge" width="140" height="28" />
+        <img src="https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white" alt="Terraform" />
       </p>
     </td>
     <td width="33.3%" valign="top">
