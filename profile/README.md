@@ -120,7 +120,7 @@ Our projects use different tools for community websites, mobile apps, data servi
     <td width="33.3%" valign="top">
       <h4>☁️ Cloud &amp; Delivery</h4>
       <p><img src="./assets/edge-stack.svg" alt="Animated edge network connecting cloud hosting to communities" width="100%" /></p>
-      <p>Projects deploy to Vercel, Cloudflare Workers, GitHub Pages, Render, and Netlify. Some services also run on Oracle Cloud Infrastructure (OCI) Free Tier compute.</p>
+      <p>Projects deploy to Vercel, Cloudflare Workers, GitHub Pages, Render, and Netlify. Terraform is part of our infrastructure as code toolkit; some services also run on Oracle Cloud Infrastructure (OCI) Free Tier compute.</p>
       <p>
         <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
         <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare Workers" />
@@ -128,6 +128,7 @@ Our projects use different tools for community websites, mobile apps, data servi
         <img src="https://img.shields.io/badge/Render-111827?style=flat-square&logo=render&logoColor=white" alt="Render" />
         <img src="https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white" alt="Netlify" />
         <img src="https://img.shields.io/badge/Oracle%20Cloud-F80000?style=flat-square&logo=oracle&logoColor=white" alt="Oracle Cloud Infrastructure" />
+        <img src="./assets/terraform-badge.svg" alt="Terraform animated badge" width="140" height="28" />
       </p>
     </td>
     <td width="33.3%" valign="top">

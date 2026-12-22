@@ -10,5 +10,5 @@
   <circle cx="194" cy="85" r="4" fill="#60a5fa"><animate attributeName="opacity" values=".25;1;.25" dur="2.6s" repeatCount="indefinite"/></circle>
   <circle cx="180" cy="105" r="4" fill="#d1fae5"><animateMotion dur="3.4s" repeatCount="indefinite" path="M0 0 -105 27"/></circle>
   <circle cx="180" cy="105" r="4" fill="#bfdbfe"><animateMotion dur="3.4s" begin="1.7s" repeatCount="indefinite" path="M0 0 105 27"/></circle>
-  <text x="180" y="179" text-anchor="middle" fill="#a7f3d0" font-family="Arial,sans-serif" font-size="9" font-weight="700" letter-spacing=".5">VERCEL · WORKERS · RENDER · NETLIFY · ORACLE CLOUD</text>
+  <text x="180" y="179" text-anchor="middle" fill="#a7f3d0" font-family="Arial,sans-serif" font-size="9" font-weight="700" letter-spacing=".5">TERRAFORM · VERCEL · WORKERS · RENDER · NETLIFY · ORACLE</text>
 </svg>
